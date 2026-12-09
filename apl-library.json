@@ -1,20 +1,20 @@
 {
-  "name": "ko_speech_tools",
-  "package": "ko-speech-tools",
-  "version": "1.0.0",
-  "title": "مكتبة ko_speech_tools — مكتبة ko_speech_tools للغة APL للغة APL",
-  "description": "مكتبة ko_speech_tools للغة APL. كلمات عربية للغة APL تلف حزمة ko_speech_tools.",
-  "entry": "ko_speech_tools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ko-speech-tools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ko_speech_tools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ko_speech_tools"
+ "name": "ko_speech_tools",
+ "package": "ko-speech-tools",
+ "version": "1.0.0",
+ "title": "مكتبة ko_speech_tools للغة APL",
+ "description": "مكتبة ko_speech_tools للغة APL. كلمات عربية للغة APL تلف حزمة ko_speech_tools.",
+ "entry": "ko_speech_tools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ko-speech-tools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ko_speech_tools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ko_speech_tools"
 }
